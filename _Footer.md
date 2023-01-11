@@ -1,1 +1,1 @@
-Emty footer
+Empty footer
