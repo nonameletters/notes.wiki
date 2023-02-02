@@ -8,7 +8,7 @@
 `sudo kubeadm init --pod-network-cidr=10.217.0.0/16 --skip-phases=addon/kube-proxy --cri-socket="unix:///var/run/cri-dockerd.sock" | tee kube_inst.log`
 
 **Helm cilium config params**  
-[https://github.com/cilium/cilium/blob/master/install/kubernetes/cilium/values.yaml](https://github.com/cilium/cilium/blob/master/install/kubernetes/cilium/values.yaml)  
+[https://github.com/cilium/cilium/blob/master/install/kubernetes/cilium/values.yaml](https://github.com/cilium/cilium/blob/master/install/kubernetes/cilium/values.yaml)    
 [[https://github.com/cilium/cilium/blob/master/Documentation/cmdref/cilium-agent.md]]([https://github.com/cilium/cilium/blob/master/Documentation/cmdref/cilium-agent.md])
 
 **Connect node to existing cluster**  
