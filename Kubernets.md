@@ -9,7 +9,7 @@
 
 **Helm cilium config params**  
 [https://github.com/cilium/cilium/blob/master/install/kubernetes/cilium/values.yaml](https://github.com/cilium/cilium/blob/master/install/kubernetes/cilium/values.yaml)  
-[https://github.com/cilium/cilium/blob/master/Documentation/cmdref/cilium-agent.md]
+[[https://github.com/cilium/cilium/blob/master/Documentation/cmdref/cilium-agent.md]]([https://github.com/cilium/cilium/blob/master/Documentation/cmdref/cilium-agent.md])
 
 **Connect node to existing cluster**  
 On master node: `kubeadm token create --print-join-command`  
