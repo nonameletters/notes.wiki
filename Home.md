@@ -6,3 +6,4 @@ ipv4-native-routing-cidr: 192.168.23.0/24
 Run server: _t-rex-64 -i --astf  
 Run client: ./trex-console --force  
 In t-rex console: start -f astf/http_manual_tunable2.py -m 100  
+In conole: tui - to run stat
