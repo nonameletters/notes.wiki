@@ -7,5 +7,10 @@ Run server: _t-rex-64 -i --astf
 Run client: ./trex-console --force  
 In t-rex console: start -f astf/http_manual_tunable2.py -m 100  
 In conole: tui - to run stat  
+
+capture record start  --tx 0 1 --rx 0 1  
+start -f astf/http_simple.py -d 1 -m 10  
+capture record stop --id 4 -o ./v4.pcap  
+
 # SSH Proxy  
 ssh -f -C2qTnN -D 1080 user@host_ip
