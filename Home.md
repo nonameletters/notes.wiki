@@ -14,3 +14,6 @@ capture record stop --id 4 -o ./v4.pcap
 
 # SSH Proxy  
 ssh -f -C2qTnN -D 1080 user@host_ip
+
+# Envoy validate config file. 
+envoy --mode validate -c <config_file_name>  
