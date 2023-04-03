@@ -17,3 +17,7 @@ ssh -f -C2qTnN -D 1080 user@host_ip
 
 # Envoy validate config file. 
 envoy --mode validate -c <config_file_name>  
+
+# Envoy enable XFF (X-Forwarded-For) in envoy config
+use_remote_address: true  
+skip_xff_append: false
