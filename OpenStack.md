@@ -9,4 +9,6 @@ os server create --flavor m1.tiny --image ce528065-dbf8-4c66-88c8-f04b03c073f8 -
 ### Connect to newly created server  
 From network node. Use ip netns exec \<network namespace name\> ssh user@ip_address  
 ### To find server IP  
-os server show \<server_name\>  
+os server show \<server_name\>    
+### Connect to mariadb in docker container  
+mysql -u root -p (After prompt enter password). 
