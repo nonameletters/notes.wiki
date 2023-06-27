@@ -11,4 +11,6 @@ From network node. Use ip netns exec \<network namespace name\> ssh user@ip_addr
 ### To find server IP  
 os server show \<server_name\>    
 ### Connect to mariadb in docker container  
-mysql -u root -p (After prompt enter password). 
+mysql -u root -p (After prompt enter password)  
+### Get URL to connect to VM  
+os console url show \<server_name\>  
